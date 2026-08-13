@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>hiyo now — delivered in under an hour | hiyo</title>
+<meta name="description" content="hiyo now: your flavors delivered in under an hour, at the same price as the shelf. Powered by Gopuff + DoorDash." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="announce">
+  <span class="bolt">⚡</span> <b>now delivering in under 1 hour in los angeles</b> — powered by gopuff + doordash. <a href="#now">check your address →</a>
+</div>
+
+<header class="header">
+  <nav class="nav">
+    <a class="brand brand-word" href="index.html">hiyo</a>
+    <div class="nav-links">
+      <a href="index.html#shop">shop all</a>
+      <a href="index.html#shop">classic pack</a>
+      <a href="index.html#shop">tropical pack</a>
+      <a href="index.html#onehour">learn more</a>
+      <a href="hiyo-now.html" class="nav-accent">hiyo now</a>
+    </div>
+    <div class="nav-right">
+      <a class="hide-sm" href="#">store locator</a>
+      <a class="hide-sm" href="#">get a taste</a>
+      <button class="hamburger" onclick="openMenu()" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      <a href="checkout.html" class="cart-pill" onclick="event.preventDefault();openCart()">cart <span class="cart-count" id="cartCount">2</span></a>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="now-hero" id="now">
+  <div class="wrap grid">
+    <div>
+      <div class="kick">⚡ on-demand</div>
+      <div class="eyebrow">hiyo now</div>
+      <h1 class="serif">delivered in under an hour.</h1>
+      <div class="facts">
+        <div><span class="k">speed</span> under 60 minutes to your door</div>
+        <div><span class="k">price</span> same price as the shelf, no markup</div>
+        <div><span class="k">hours</span> available 8:00 am – 11:00 pm daily</div>
+        <div><span class="k">coverage</span> los angeles metro · more cities soon</div>
+      </div>
+      <div class="chips-row retailer-chips">
+        <span class="chip"><img class="logo" src="assets/gopuff-icon.png" alt="gopuff" /> Gopuff</span>
+        <span class="chip"><img class="logo" src="assets/doordash-icon.svg" alt="DoorDash" /> DoorDash</span>
+        <span class="delivery-badge"><span class="bolt">⚡</span> Under 1 hr</span>
+      </div>
+    </div>
+    <div class="now-visual">
+      <div class="float-badge"><span class="bolt">⚡</span> ~45 min near you</div>
+      <img src="assets/can-blackberrylemon.jpg" alt="hiyo can available on demand" />
+    </div>
+  </div>
+</section>
+
+<!-- ADDRESS BAR -->
+<div class="now-addrbar">
+  <div class="wrap inner">
+    <span class="lbl">deliver to</span>
+    <div class="field">
+      <span aria-hidden="true">📍</span>
+      <input id="nowAddr" type="text" placeholder="enter your address — e.g. 1200 abbot kinney blvd, venice, ca" />
+      <button class="btn btn-dark" onclick="nowCheck()">check availability</button>
+    </div>
+    <span class="now-addr-state" id="nowAddrState"><span>✓</span> in your zone · delivered in ~45 min</span>
+  </div>
+</div>
+
+<!-- GRID -->
+<section class="now-section">
+  <div class="wrap">
+    <div class="now-gridwrap show" id="nowGridWrap">
+      <div class="now-grid" id="nowGrid"><!-- injected by app.js --></div>
+      <div class="now-disclaimer">
+        products and pricing shown reflect live gopuff / doordash inventory near you. small-format, delivery-only sizes, and your order still lands in your hiyo account like any other.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- reassurance band -->
+<section class="how" style="padding:70px 0">
+  <div class="wrap">
+    <div class="eyebrow">why hiyo now</div>
+    <h2 class="serif" style="font-size:clamp(28px,3.4vw,42px);margin-top:12px;max-width:640px">a cold can now, not a case in two days.</h2>
+    <div class="steps now-steps-3">
+      <div class="step"><div class="icon">⚡</div><h3>need-it-now, captured</h3><p>keep the occasion sale on drinkhiyo.com instead of losing it to retail or a marketplace.</p></div>
+      <div class="step"><div class="icon">🧾</div><h3>same price as the shelf</h3><p>no surprise markup. delivery is a small, transparent add-on at checkout.</p></div>
+      <div class="step"><div class="icon">📦</div><h3>no new ops</h3><p>gopuff + doordash act as the delivery 3pl. no warehouse changes, no new fleet.</p></div>
+    </div>
+    <div class="assurance">
+      <span><span class="tick">✓</span> order &amp; customer record stay with hiyo</span>
+      <span><span class="tick">✓</span> same shopify checkout &amp; account</span>
+      <span><span class="tick">✓</span> go live in 2–3 weeks</span>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="top">
+      <div class="updates">
+        <h3 class="serif">don&rsquo;t miss out on hiyo updates.</h3>
+        <div class="toggle"><button class="btn btn-white">email</button><button class="btn btn-outline" style="color:#fff">sms</button></div>
+        <div class="subscribe"><input placeholder="enter your email." /><button>›</button></div>
+      </div>
+      <div><div class="colhead">support</div><ul><li><a href="#">track your order</a></li><li><a href="#">help center</a></li><li><a href="#">faqs</a></li></ul></div>
+      <div><div class="colhead">about</div><ul><li><a href="#">our story</a></li><li><a href="#">ingredients</a></li></ul></div>
+      <div><div class="colhead">hiyo now</div><ul><li><a href="hiyo-now.html">check availability</a></li><li><a href="index.html#onehour">how it works</a></li><li><a href="#">delivery zones</a></li></ul></div>
+      <div><div class="colhead">legal</div><ul><li><a href="#">privacy</a></li><li><a href="#">terms</a></li></ul></div>
+    </div>
+    <div class="base"><span>© 2026 hiyo</span><span>hiyo now · one-hour delivery powered by Vesper Commerce · Gopuff + DoorDash</span></div>
+  </div>
+</footer>
+
+<div class="demo-ribbon"><span class="bolt">⚡</span> Vesper Commerce demo · 1-hour delivery concept</div>
+
+<script src="app.js"></script>
+</body>
+</html>

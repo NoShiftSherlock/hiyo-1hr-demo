@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>blackberry lemon social tonic (12 fl oz) | hiyo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="announce">
+  <span class="bolt">⚡</span> <b>now delivering in under 1 hour in los angeles</b> — powered by gopuff + doordash. <a href="#onehr">check your address →</a>
+</div>
+
+<!-- light header on PDP -->
+<header class="header light">
+  <nav class="nav">
+    <a class="brand brand-word" href="index.html">hiyo</a>
+    <div class="nav-links">
+      <a href="index.html#shop">shop all</a>
+      <a href="index.html#shop">classic pack</a>
+      <a href="index.html#shop">tropical pack</a>
+      <a href="index.html#onehour">learn more</a>
+      <a href="hiyo-now.html" class="nav-accent">hiyo now</a>
+    </div>
+    <div class="nav-right">
+      <a class="hide-sm" href="#">store locator</a>
+      <a class="hide-sm" href="#">get a taste</a>
+      <button class="hamburger" onclick="openMenu()" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      <a href="checkout.html" class="cart-pill" onclick="event.preventDefault();openCart()">cart <span class="cart-count" id="cartCount">2</span></a>
+    </div>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="pdp">
+    <!-- media -->
+    <div class="pdp-media">
+      <div class="main">
+        <div class="line-flag"><span class="tag line"><span class="dot" style="background:#C2246E"></span></span> blackberry lemon</div>
+        <img src="assets/can-blackberrylemon.jpg" alt="hiyo blackberry lemon social tonic" />
+      </div>
+      <div class="thumbs">
+        <div><img src="assets/pack-tropical.jpg" alt="" /></div>
+        <div><img src="assets/can-strawberryguava.jpg" alt="" /></div>
+        <div><img src="assets/can-blackberrylemon.jpg" alt="" /></div>
+      </div>
+    </div>
+
+    <!-- info -->
+    <div class="pdp-info">
+      <div class="eyebrow" style="margin-bottom:10px">blackberry lemon · best seller · 2,417 reviews ★ 4.8</div>
+      <h1 class="serif">blackberry lemon</h1>
+      <p class="desc">dark blackberry over bright lemon, with the float you came for. organic, 0% abv and 30 calories, crafted with ashwagandha, l-theanine, lion&rsquo;s mane, lemon balm, passion flower and ginger.</p>
+
+      <div class="price-line">
+        <span class="p">$44.99</span>
+        <span class="sep">|</span>
+        <span class="muted">12 pack – 12 fl oz cans.</span>
+        <span class="sep">|</span>
+        <span class="muted">$3.75 per can</span>
+      </div>
+
+      <!-- purchase modes: Subscribe / Buy Once / 1-Hour Delivery -->
+      <div class="buy-modes" id="buyModes">
+        <button class="buy-mode" data-mode="subscribe" onclick="setMode('subscribe')">subscribe &amp; save 10%<small>$40.49 · every 4 wks</small></button>
+        <button class="buy-mode active" data-mode="once" onclick="setMode('once')">buy once<small>$44.99 · ships 2 days</small></button>
+        <button class="buy-mode onehr" data-mode="onehr" onclick="setMode('onehr')"><span class="bolt">⚡</span> 1-hour delivery<small>from $4.49 · under 1 hr</small></button>
+      </div>
+
+      <!-- default (subscribe/once) benefits -->
+      <div class="benefits" id="stdBenefits">
+        <div><span class="tick">✓</span> modify &amp; cancel anytime</div>
+        <div><span class="tick">✓</span> save 10% on each order</div>
+        <div><span class="tick">✓</span> free float flight with 1st order</div>
+        <div><span class="tick">✓</span> priority customer support</div>
+      </div>
+
+      <!-- 1-hour module, shown when 1-hour mode selected -->
+      <div class="onehr-module" id="onehrModule" style="display:none">
+        <div class="top">
+          <div class="t"><span class="bolt">⚡</span> need it today? get it in about an hour.</div>
+          <div class="retailer-chips">
+            <span class="chip"><img class="logo" src="assets/gopuff-icon.png" alt="gopuff" /> Gopuff</span>
+            <span class="chip"><img class="logo" src="assets/doordash-icon.svg" alt="DoorDash" /> DoorDash</span>
+          </div>
+        </div>
+        <div class="sub">delivered from a gopuff or doordash near you. choose a delivery-only size below, perfect for tonight.</div>
+        <div class="addr-field">
+          <span aria-hidden="true">📍</span>
+          <input id="pdpAddr" type="text" placeholder="1200 abbot kinney blvd, venice, ca" />
+          <button class="btn btn-dark" onclick="pdpCheck()">Check</button>
+        </div>
+        <div id="pdpAvail" style="display:none">
+          <div class="avail-head" style="margin-top:18px;color:#7ee0c0"><span>✓</span> in stock near you · delivered in ~45 min</div>
+          <div class="mini-prod"><img src="assets/can-blackberrylemon.jpg" alt=""/><div class="info"><div class="name">single can (trial)</div><div class="meta">12 fl oz · $4.49</div></div><button class="mini-add" onclick="addToCart()">add</button></div>
+          <div class="mini-prod"><img src="assets/can-blackberrylemon.jpg" alt=""/><div class="info"><div class="name">4-pack</div><div class="meta">4 × 12 fl oz · $15.99</div></div><button class="mini-add" onclick="addToCart()">add</button></div>
+          <a href="checkout.html" class="btn btn-white btn-block" style="margin-top:14px">check out · 1-hour delivery →</a>
+        </div>
+        <div class="pill-note">order &amp; customer data stay in hiyo's shopify, routed to the nearest stocked store automatically.</div>
+      </div>
+
+      <!-- qty + add -->
+      <div class="qty-row" id="stdBuyRow">
+        <div class="qty"><button onclick="qty(-1)">−</button><span id="qtyVal">1</span><button onclick="qty(1)">+</button></div>
+        <button class="btn btn-dark add-cta btn-lg" id="addBtn" onclick="addToCart()">add to cart — $44.99</button>
+      </div>
+
+      <div class="guarantee"><b>satisfaction guarantee.</b> we stand behind every can. if you're not satisfied, email hello@drinkhiyo.com.</div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="top">
+      <div class="updates">
+        <h3 class="serif">don&rsquo;t miss out on hiyo updates.</h3>
+        <div class="toggle"><button class="btn btn-white">email</button><button class="btn btn-outline" style="color:#fff">sms</button></div>
+        <div class="subscribe"><input placeholder="enter your email." /><button>›</button></div>
+      </div>
+      <div><div class="colhead">support</div><ul><li><a href="#">track your order</a></li><li><a href="#">help center</a></li><li><a href="#">faqs</a></li></ul></div>
+      <div><div class="colhead">about</div><ul><li><a href="#">our story</a></li><li><a href="#">ingredients</a></li></ul></div>
+      <div><div class="colhead">1-hour delivery</div><ul><li><a href="index.html#onehour">check availability</a></li><li><a href="index.html#onehour">how it works</a></li></ul></div>
+      <div><div class="colhead">legal</div><ul><li><a href="#">privacy</a></li><li><a href="#">terms</a></li></ul></div>
+    </div>
+    <div class="base"><span>© 2026 hiyo</span><span>One-hour delivery powered by Vesper Commerce · gopuff + DoorDash</span></div>
+  </div>
+</footer>
+
+<div class="demo-ribbon"><span class="bolt">⚡</span> Vesper Commerce demo · 1-hour delivery concept</div>
+
+<script src="app.js"></script>
+</body>
+</html>

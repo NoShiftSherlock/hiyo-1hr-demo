@@ -774,3 +774,41 @@ h1, h2, h3, .serif {
   .addr-field { flex-wrap: wrap; }
   .addr-field .btn { padding: 12px 18px; }
 }
+
+/* ---------- photographic hero ----------
+   hiyo's own cheers shot, composed so the cans sit right and the headline gets
+   clean plum space left. The scrim is light because the art already carries it. */
+.hero-photo {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero-photo::after {
+  background: linear-gradient(90deg, rgba(24,10,20,.55) 0%, rgba(24,10,20,.28) 36%, rgba(24,10,20,0) 62%);
+}
+@media (max-width: 900px) {
+  .hero-photo { background-position: 74% center; }
+  .hero-photo::after {
+    background: linear-gradient(180deg, rgba(24,10,20,.74) 0%, rgba(24,10,20,.66) 40%, rgba(24,10,20,.86) 100%);
+  }
+}
+
+/* the now page banner gets the same photograph, pushed right and scrimmed hard
+   so the facts list and the visual panel still read cleanly on top of it */
+.now-hero-photo {
+  position: relative;
+  background-image: url('assets/hero-cheers.jpg');
+  background-size: cover;
+  background-position: 78% center;
+  background-repeat: no-repeat;
+}
+.now-hero-photo::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(24,10,20,.94) 0%, rgba(24,10,20,.88) 42%, rgba(24,10,20,.74) 100%);
+  pointer-events: none;
+}
+.now-hero-photo > * { position: relative; z-index: 1; }
+@media (max-width: 900px) {
+  .now-hero-photo::before { background: rgba(24,10,20,.90); }
+}

@@ -24,6 +24,10 @@ A shared cart drawer and a mobile hamburger menu are on every page.
 - Can photography and the pack shots are hiyo's own, pulled from their live Shopify storefront.
   They are shot on a warm backdrop, so panels let the image fill rather than float it on a
   mismatched cream.
+- The hero banner uses hiyo's own homepage cheers photograph. It is a portrait frame, so it was
+  recomposed onto a 2400x1000 canvas with the can cluster flush right and a feathered plum field
+  on the left, giving the headline clean space without covering the product. The same image
+  backs the hiyo now banner under a heavier scrim.
 
 ## Real vs illustrative
 
